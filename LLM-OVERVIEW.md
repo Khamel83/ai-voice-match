@@ -1,15 +1,18 @@
-# LLM Overview — ai-voice-match
-*Updated: 2026-05-10 07:35 UTC | Tier: micro | Auto-updated: daily cron*
+# LLM-OVERVIEW — ai-voice-match
+> Current compressed briefing. Updated 2026-09-13. Agent behavior is defined in `AGENTS.md`. This derived file is not an independent authority.
 
-## What This Is
-Generate AI responses in your authentic voice using prompt engineering - no model training required
+## What this repo is
+`ai-voice-match` is a service project aimed at generating AI responses matching an authentic human voice via prompt engineering techniques without requiring custom model fine-tuning or training.
 
-## Current State
-*Status: 🟢 active from local git history* — 1 commits in the rolling window; last commit 9 minutes ago.
+## Machine & Host Ownership
+Production hosting and management runtime targets are currently unconfigured (`host: unknown`, `managed_by: unknown`, systemd unit `ai-voice-match`) under `homelab.yaml` specification; monitoring state is currently set to `standby`.
 
-## Key Commands
-- `git status --short`
-- `git log --oneline -5`
+## What is actually built
+The repository contains initial metadata, homelab contract definitions, and documentation:
+- `homelab.yaml`: Homelab project contract (`schema: homelab.project/v1`) defining project ID `ai-voice-match`, kind `service`, lifecycle `development`, monitoring state `standby`, service unit `ai-voice-match`, and telemetry endpoints (`homelab-api:/observations`).
+- `README.md` & `CONTEXT.md`: High-level service overview and description.
+- No executable source code, API routes, or databases are currently implemented in the repository tree.
 
-## Gotchas
-- Keep changes small and verify against local docs before assuming project intent.
+## Canonical entry points
+- Project Contract: `homelab.yaml`
+- Overview Documentation: `README.md`, `CONTEXT.md`
